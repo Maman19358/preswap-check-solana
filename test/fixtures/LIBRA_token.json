@@ -1,0 +1,41 @@
+{
+ "data": {
+  "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+  "type": "token",
+  "attributes": {
+   "address": "Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+   "name": "LIBRA",
+   "symbol": "LIBRA",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/54433/large/libra-logo.png?1739612550",
+   "coingecko_coin_id": "libra-5",
+   "total_supply": "999982774746793.0",
+   "normalized_total_supply": "999982774.746793",
+   "price_usd": "0.00148936379",
+   "fdv_usd": "1489338.13525912",
+   "total_reserve_in_usd": "781319.92524699517538986524466",
+   "volume_usd": {
+    "h24": "168.6181216933"
+   },
+   "market_cap_usd": "446783.480820493"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_DywR4cjNLhPy1dV9tBShpCbXoAAq3LN3Wajj9Gw64co9",
+      "type": "pool"
+     },
+     {
+      "id": "solana_3oa7uWWztewyUR27yP6NPVpde1XNuyAgfTBxhxxqPVTx",
+      "type": "pool"
+     },
+     {
+      "id": "solana_CeubWwtcmVctX47UWLmVZJ9zENtC5tdBecfE6sb4gU7k",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ }
+}

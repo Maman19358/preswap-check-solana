@@ -1,0 +1,65 @@
+{
+ "data": {
+  "id": "solana_EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "type": "token",
+  "attributes": {
+   "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+   "name": "dogwifhat",
+   "symbol": "$WIF",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428",
+   "image": {
+    "thumb": "https://coin-images.coingecko.com/coins/images/33566/thumb/dogwifhat.jpg?1702499428",
+    "small": "https://coin-images.coingecko.com/coins/images/33566/small/dogwifhat.jpg?1702499428",
+    "large": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428"
+   },
+   "banner_image_url": null,
+   "coingecko_coin_id": "dogwifcoin",
+   "websites": [
+    "https://dogwifcoin.org",
+    "https://dogwifhat.us"
+   ],
+   "discord_url": null,
+   "farcaster_url": null,
+   "zora_url": null,
+   "telegram_handle": "dogwifcoin",
+   "twitter_handle": "dogwifcoin",
+   "description": "dogwifhat (WIF) is a Solana-based memecoin featuring a Shiba Inu dog wearing a pink knitted hat that has become a central figure in the 2024-2026 market. Originally launched anonymously in late 2023, the project operates on a decentralized, community-driven model with no formal venture capital backing or complex tokenomics. It represents a cultural phenomenon on the Solana blockchain that celebrates whimsy and simplicity over technical complexity, focusing on its identity as a playful mascot for the digital finance era. The project\u2019s main value proposition is its \"Pure Meme Identity,\" as it maintains a strict focus on its meme origins without forced utility or a pivot toward DeFi and gaming.\n\nThe project embodies the community-driven nature of the Solana ecosystem, prioritizing \"vibes\" and meme-sharing as its primary growth drivers. It follows a \"hat stays on\" philosophy, maintaining a singular focus on its core meme rather than building a complex ecosystem. While the project does not have a formal governance structure or DAO, decisions are largely driven by social consensus among the community and key influencers. Notable community initiatives include the \"Sphere Wif Hat\" campaign, which raised nearly $700,000 in USDC in March 2024 to put the mascot on the Las Vegas Sphere. However, after a year of negotiations and delays, organizers officially abandoned the advertisement on March 31, 2025, and initiated a full refund process for donors.\n\nThe initial team behind dogwifhat remains anonymous, which is a standard practice within the memecoin sector. The coin's narrative is heavily influenced by prominent crypto personalities, most notably Ansem, who was a key figure in the project's early viral growth and subsequent marketing initiatives. Regarding integrations, WIF has deep liquidity across major Solana decentralized exchanges like Jupiter and Raydium, is available on the Unichain network via official contract bridging, and is listed on major centralized exchanges including Binance, Coinbase, Kraken, and Bybit.\n\nWIF is a purely speculative asset whose value is primarily driven by community sentiment and meme culture rather than traditional utility. It was launched without a presale or significant venture capital allocation, meaning the token's supply is fully circulating. The project has achieved a \"blue chip\" status in the memecoin space, often serving as a beta-play for the broader health of the Solana ecosystem. No native decentralized applications or trading bots have been officially launched by the core team, as the project maintains its focus on its identity as \"literally a dog wif a hat\".",
+   "gt_score": 84.00000000000001,
+   "gt_score_details": {
+    "pool": 100.0,
+    "transaction": 64.0,
+    "creation": 100.0,
+    "info": 100.0,
+    "holders": 75.0
+   },
+   "gt_verified": true,
+   "categories": [
+    "With Something",
+    "Dog",
+    "Animal"
+   ],
+   "gt_category_ids": [
+    "with-something",
+    "dog",
+    "animal"
+   ],
+   "holders": {
+    "count": 264889,
+    "distribution_percentage": {
+     "top_10": "45.2752",
+     "11_20": "10.8378",
+     "21_40": "13.6714",
+     "rest": "30.2156"
+    },
+    "last_updated": "2026-12-03T12:55:04Z"
+   },
+   "mint_authority": "no",
+   "freeze_authority": "no",
+   "is_honeypot": "unknown",
+   "is_nsfw": false,
+   "developer_address": "7VqapKveFwLGkup5hycheaLLkmkrfS83yLp5r8L4A7ET",
+   "developer_holding_percentage": "0.0"
+  }
+ }
+}

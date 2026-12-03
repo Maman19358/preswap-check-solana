@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PreSwap Check — Check a Solana token before you swap</title>
+  <meta name="description" content="Paste a Solana token address and get a plain-language safety score before you swap. Data by CoinGecko API.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>PreSwap Check</h1>
+    <p class="tagline">Check a Solana token <strong>before</strong> you swap. Paste an address, get a plain-language safety score — no wallet needed.</p>
+  </header>
+
+  <main>
+    <section class="checker">
+      <form id="check-form">
+        <label for="address">Solana token address</label>
+        <div class="input-row">
+          <input id="address" type="text" placeholder="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v" autocomplete="off" spellcheck="false">
+          <button type="submit" id="check-btn">Check token</button>
+        </div>
+        <p class="hint">Try one: <span id="examples"></span></p>
+        <p class="error" id="form-error" hidden></p>
+      </form>
+    </section>
+
+    <section id="loading" hidden>
+      <p>Checking the token…</p>
+    </section>
+
+    <section id="result" hidden>
+      <div id="verdict-banner"></div>
+
+      <div class="token-head" id="token-head"></div>
+
+      <h2>What we checked</h2>
+      <div class="gates" id="gates"></div>
+
+      <h2>Top holders</h2>
+      <p class="fine" id="holders-note"></p>
+      <div class="table-wrap">
+        <table id="holders-table">
+          <thead>
+            <tr><th>#</th><th>Wallet</th><th>Label</th><th>Share</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <p class="fine" id="meta-line"></p>
+    </section>
+
+    <section class="how">
+      <h2>How the score works</h2>
+      <p>Every token is checked against 7 gates, each worth points out of 100:</p>
+      <ol>
+        <li><strong>Fresh</strong> — how old is the token? Brand-new tokens have no track record.</li>
+        <li><strong>Holders</strong> — how many wallets hold it?</li>
+        <li><strong>Bundle</strong> — how much sits in the top 10 wallets? High concentration means one seller can crash the price. <em>Partial:</em> public data cannot prove wallets share one owner.</li>
+        <li><strong>Liquidity</strong> — how big is the pool, and how much of it is locked?</li>
+        <li><strong>Dev</strong> — can the creator print more tokens or freeze wallets? Is it flagged as a honeypot?</li>
+        <li><strong>Supply</strong> — is total supply inside the 500M–1B sweet spot?</li>
+        <li><strong>Narrative</strong> — a human call, never auto-scored. Does the project have a story people care about?</li>
+      </ol>
+      <p><strong>SAFE</strong> 75–100 · <strong>CAUTION</strong> 50–74 · <strong>RISKY</strong> 0–49. A token younger than 5 days can never score SAFE.</p>
+      <p class="fine">Educational tool, not financial advice. Scores come from public on-chain data. Holder data is Beta and can change.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Data by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko API</a> · Built for the CoinGecko Long Tail hackathon (Consumer track) · <a href="https://github.com/Maman19358/preswap-check-solana" target="_blank" rel="noopener">Source on GitHub</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

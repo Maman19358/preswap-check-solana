@@ -1,0 +1,1 @@
+{"description":"Pre-swap token safety check for Solana — paste a token address, get a plain-language safety score. Data by CoinGecko API.","engines":{"node":">=18"},"license":"MIT","name":"preswap-check-solana","scripts":{"dev":"node scripts/dev-server.mjs","test":"node test/score.test.cjs"},"version":"0.1.0"}

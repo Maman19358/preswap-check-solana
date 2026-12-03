@@ -1,0 +1,1984 @@
+{
+ "data": [
+  {
+   "id": "solana_DywR4cjNLhPy1dV9tBShpCbXoAAq3LN3Wajj9Gw64co9",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.00148936379",
+    "base_token_price_native_currency": "0.0000213087490932794",
+    "quote_token_price_usd": "65.078156018688630357458269153044501011368137245",
+    "quote_token_price_native_currency": "1.0",
+    "base_token_price_quote_token": "0.00002130874909",
+    "quote_token_price_base_token": "46929.080427128",
+    "address": "DywR4cjNLhPy1dV9tBShpCbXoAAq3LN3Wajj9Gw64co9",
+    "name": "LIBRA / SOL",
+    "pool_created_at": "2025-02-14T22:02:29Z",
+    "token_price_usd": "0.00148936379",
+    "fdv_usd": "1489338.1353316",
+    "market_cap_usd": "446783.480842236",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "-3.69",
+     "h24": "-19.35"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "h6": {
+      "buys": 2,
+      "sells": 1,
+      "buyers": 2,
+      "sellers": 1,
+      "unique_traders": 3
+     },
+     "h24": {
+      "buys": 13,
+      "sells": 6,
+      "buyers": 8,
+      "sellers": 3,
+      "unique_traders": 10
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "27.4946908786",
+     "h24": "151.127884651"
+    },
+    "reserve_in_usd": "2737.4994"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "raydium",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_3oa7uWWztewyUR27yP6NPVpde1XNuyAgfTBxhxxqPVTx",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.001540667394",
+    "base_token_price_native_currency": "0.0000229533589945549",
+    "quote_token_price_usd": "66.805005291933273726841686587216190087769915796",
+    "quote_token_price_native_currency": "1.0",
+    "base_token_price_quote_token": "0.00002295335899",
+    "quote_token_price_base_token": "43566.6082788678",
+    "address": "3oa7uWWztewyUR27yP6NPVpde1XNuyAgfTBxhxxqPVTx",
+    "name": "LIBRA / SOL",
+    "pool_created_at": "2025-05-05T15:54:32Z",
+    "token_price_usd": "0.001540667394",
+    "fdv_usd": "1540640.85561403",
+    "market_cap_usd": "462173.678273363",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "-16.36"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "h6": {
+      "buys": 1,
+      "sells": 0,
+      "buyers": 1,
+      "sellers": 0,
+      "unique_traders": 1
+     },
+     "h24": {
+      "buys": 10,
+      "sells": 2,
+      "buyers": 9,
+      "sellers": 2,
+      "unique_traders": 10
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.4467114422",
+     "h24": "12.4779629951"
+    },
+    "reserve_in_usd": "186.5052"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_5o4b3z5LETqM8EMspgp9WVpQt7CAx589hVrUFonTWywu",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.001585541629",
+    "base_token_price_native_currency": "0.0000229533589945549",
+    "quote_token_price_usd": "66.726569030863376143460602091",
+    "quote_token_price_native_currency": "1.0",
+    "base_token_price_quote_token": "0.00002295335899",
+    "quote_token_price_base_token": "43566.6082788678",
+    "address": "5o4b3z5LETqM8EMspgp9WVpQt7CAx589hVrUFonTWywu",
+    "name": "LIBRA / SOL",
+    "pool_created_at": "2025-02-14T22:17:28Z",
+    "token_price_usd": "0.001585541629",
+    "fdv_usd": "1585514.31764397",
+    "market_cap_usd": "475635.175758429",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "-13.86"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "h6": {
+      "buys": 1,
+      "sells": 0,
+      "buyers": 1,
+      "sellers": 0,
+      "unique_traders": 1
+     },
+     "h24": {
+      "buys": 4,
+      "sells": 12,
+      "buyers": 2,
+      "sellers": 9,
+      "unique_traders": 10
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.002912548012",
+     "h24": "2.4774154926"
+    },
+    "reserve_in_usd": "115.6601"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "orca",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_CeubWwtcmVctX47UWLmVZJ9zENtC5tdBecfE6sb4gU7k",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.001686720857",
+    "base_token_price_native_currency": "0.0000238917316777084",
+    "quote_token_price_usd": "72.037757275301636985860347890262494211127520489",
+    "quote_token_price_native_currency": "1.0",
+    "base_token_price_quote_token": "0.00002389173168",
+    "quote_token_price_base_token": "41855.4842943019",
+    "address": "CeubWwtcmVctX47UWLmVZJ9zENtC5tdBecfE6sb4gU7k",
+    "name": "LIBRA / SOL",
+    "pool_created_at": "2025-02-14T22:09:45Z",
+    "token_price_usd": "0.001686720857",
+    "fdv_usd": "1686691.80280615",
+    "market_cap_usd": "505987.201219428",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "-8.14"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": 0
+     },
+     "h24": {
+      "buys": 3,
+      "sells": 2,
+      "buyers": 1,
+      "sellers": 1,
+      "unique_traders": 2
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "2.5348585546"
+    },
+    "reserve_in_usd": "72.2955"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_BzzMNvfm7T6zSGFeLXzERmRxfKaNLdo4fSzvsisxcSzz",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.08453442852",
+    "base_token_price_native_currency": "0.0000373506259993701",
+    "quote_token_price_usd": "1.0032343616",
+    "quote_token_price_native_currency": "0.0111450263962924",
+    "base_token_price_quote_token": "0.003351326831",
+    "quote_token_price_base_token": "298.3892799141",
+    "address": "BzzMNvfm7T6zSGFeLXzERmRxfKaNLdo4fSzvsisxcSzz",
+    "name": "LIBRA / USDC",
+    "pool_created_at": "2025-02-14T21:44:01Z",
+    "token_price_usd": "0.08453442852",
+    "fdv_usd": "84533008.4836338",
+    "market_cap_usd": "25358908.4350994",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "20063902.1012"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_2YhiUahn1pem721ermAvabGmnWqtAjXCsyBw3ZLfviV1",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.07337086967",
+    "base_token_price_native_currency": "0.0000264987791835664",
+    "quote_token_price_usd": "128.8761604071",
+    "quote_token_price_native_currency": "1.0",
+    "base_token_price_quote_token": "0.00002649877918",
+    "quote_token_price_base_token": "37737.5875723424",
+    "address": "2YhiUahn1pem721ermAvabGmnWqtAjXCsyBw3ZLfviV1",
+    "name": "LIBRA / SOL",
+    "pool_created_at": "2025-02-14T22:05:36Z",
+    "token_price_usd": "0.07337086967",
+    "fdv_usd": "73370064.2466968",
+    "market_cap_usd": "18813806.4113614",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "185004.8101"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_9ctxQ5NV9S2A3rFuoXDXuiEHPNsfJfGhpQ8UE2nhBYoN",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "5.0225496661",
+    "base_token_price_native_currency": "0.0263830943221869",
+    "quote_token_price_usd": "0.3903531234",
+    "quote_token_price_native_currency": "0.00205049705008543",
+    "base_token_price_quote_token": "12.8666824081",
+    "quote_token_price_base_token": "0.07772011217",
+    "address": "9ctxQ5NV9S2A3rFuoXDXuiEHPNsfJfGhpQ8UE2nhBYoN",
+    "name": "RAY / LIBRA",
+    "pool_created_at": "2025-02-16T01:31:12Z",
+    "token_price_usd": "0.3903531234",
+    "fdv_usd": "390346399.468609",
+    "market_cap_usd": "117099212.698256",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "100795.624"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "raydium-clmm",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_3DMUfMxguNdSQYXWLQjYP4U7k6wa57QeLRBoLA6vTZ9S",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.1297820045",
+    "base_token_price_native_currency": "0.0000681278900764498",
+    "quote_token_price_usd": "128.8761604071",
+    "quote_token_price_native_currency": "1.0",
+    "base_token_price_quote_token": "0.00006812789008",
+    "quote_token_price_base_token": "14678.2763839868",
+    "address": "3DMUfMxguNdSQYXWLQjYP4U7k6wa57QeLRBoLA6vTZ9S",
+    "name": "LIBRA / SOL",
+    "pool_created_at": "2025-02-14T22:09:10Z",
+    "token_price_usd": "0.1297820045",
+    "fdv_usd": "129780579.82763",
+    "market_cap_usd": "33278786.5173663",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "82449.8341"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_5jXUZVPm6nM658bkr28R75HqAiy4JYmY65yuJ7SuPjgN",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.01247880601",
+    "base_token_price_native_currency": "0.000681835883532102",
+    "quote_token_price_usd": "1.0032343616",
+    "quote_token_price_native_currency": "0.0080918650463583",
+    "base_token_price_quote_token": "0.08426189508",
+    "quote_token_price_base_token": "11.8677606178",
+    "address": "5jXUZVPm6nM658bkr28R75HqAiy4JYmY65yuJ7SuPjgN",
+    "name": "LIBRA / USDC",
+    "pool_created_at": "2025-02-14T22:27:20Z",
+    "token_price_usd": "0.01247880601",
+    "fdv_usd": "12478596.3870257",
+    "market_cap_usd": "3743432.16754685",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "43637.8827"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_13jW1a4xRjpG8Fx9HsBuHzCkBRThsFgzGoThc5LbmjUD",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.1243053034",
+    "base_token_price_native_currency": "0.0000602737826315827",
+    "quote_token_price_usd": "85.7025965823",
+    "quote_token_price_native_currency": "1.0",
+    "base_token_price_quote_token": "0.00006027378263",
+    "quote_token_price_base_token": "16590.9613822049",
+    "address": "13jW1a4xRjpG8Fx9HsBuHzCkBRThsFgzGoThc5LbmjUD",
+    "name": "LIBRA / SOL",
+    "pool_created_at": "2025-02-14T22:18:05Z",
+    "token_price_usd": "0.1243053034",
+    "fdv_usd": "124303593.269846",
+    "market_cap_usd": "31874447.2375987",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "30303.0172"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_F3XcRHD1YsmM75i3TVjC5WUusptMzUjFRpaiZMMPyR9D",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.1852140978",
+    "base_token_price_native_currency": "0.00108655460409678",
+    "quote_token_price_usd": "0.03172939789",
+    "quote_token_price_native_currency": "0.000186139844481111",
+    "base_token_price_quote_token": "5.8373026319",
+    "quote_token_price_base_token": "0.171312002",
+    "address": "F3XcRHD1YsmM75i3TVjC5WUusptMzUjFRpaiZMMPyR9D",
+    "name": "LIBRA / RETARDIO",
+    "pool_created_at": "2025-02-22T00:46:00Z",
+    "token_price_usd": "0.1852140978",
+    "fdv_usd": "185213887.228413",
+    "market_cap_usd": "55561038.7950538",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "19366.3208"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_6ogzHhzdrQr9Pgv6hZ2MNze7UrzBMAFyBBWUYp1Fhitx",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_BQsSsUA2rbVub8uPwdn4ygqsLs2SSVyAC4jNozoPyXGe",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "20.9294640904",
+    "base_token_price_native_currency": "0.10484652885704",
+    "quote_token_price_usd": "1.2815912154",
+    "quote_token_price_native_currency": "0.00642015437049088",
+    "base_token_price_quote_token": "16.3308423453",
+    "quote_token_price_base_token": "0.06123382853",
+    "address": "BQsSsUA2rbVub8uPwdn4ygqsLs2SSVyAC4jNozoPyXGe",
+    "name": "TRUMP / LIBRA",
+    "pool_created_at": "2025-02-14T23:16:01Z",
+    "token_price_usd": "1.2815912154",
+    "fdv_usd": "1281569139.66681",
+    "market_cap_usd": "384455287.605216",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "22154.7419"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_3mZgXnAe9S1MWa5gq6CcZe1pRcGSAGTzTMByNkFjX5sk",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.2291710826",
+    "base_token_price_native_currency": "0.000126732181834675",
+    "quote_token_price_usd": "169.87",
+    "quote_token_price_native_currency": "1.0",
+    "base_token_price_quote_token": "0.0001267321818",
+    "quote_token_price_base_token": "7890.65559768",
+    "address": "3mZgXnAe9S1MWa5gq6CcZe1pRcGSAGTzTMByNkFjX5sk",
+    "name": "LIBRA / SOL",
+    "pool_created_at": "2025-02-14T22:18:43Z",
+    "token_price_usd": "0.2291710826",
+    "fdv_usd": "229170860.429584",
+    "market_cap_usd": "68747377.0209034",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "18498.8065"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_Hax17ekS5tVBprUJZztVJsMJeAdDNDcCNVpB7tPmP2ra",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.442719654",
+    "base_token_price_native_currency": "0.00234747505735287",
+    "quote_token_price_usd": "193.27",
+    "quote_token_price_native_currency": "1.0",
+    "base_token_price_quote_token": "0.002347475057",
+    "quote_token_price_base_token": "425.989616745",
+    "address": "Hax17ekS5tVBprUJZztVJsMJeAdDNDcCNVpB7tPmP2ra",
+    "name": "LIBRA / SOL",
+    "pool_created_at": "2025-02-16T02:59:16Z",
+    "token_price_usd": "0.442719654",
+    "fdv_usd": "442719325.874513",
+    "market_cap_usd": "132808269.79914",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "18059.3964"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_9TaNRMZpFiwyC7zaudSwVVS4WWMVkNodjLqM32SHCH5m",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.5747191989",
+    "base_token_price_native_currency": "0.00286674924831569",
+    "quote_token_price_usd": "198.54",
+    "quote_token_price_native_currency": "1.0",
+    "base_token_price_quote_token": "0.002866749248",
+    "quote_token_price_base_token": "348.827160446",
+    "address": "9TaNRMZpFiwyC7zaudSwVVS4WWMVkNodjLqM32SHCH5m",
+    "name": "LIBRA / SOL",
+    "pool_created_at": "2025-02-14T22:49:52Z",
+    "token_price_usd": "0.5747191989",
+    "fdv_usd": "574718824.663973",
+    "market_cap_usd": "172405859.411557",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "18736.1684"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_BEFrNg2GRwq37joZhkiKPLJD9oYH26SEQWtPCNajnMi7",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "1.8247868204",
+    "base_token_price_native_currency": "0.00868298369527125",
+    "quote_token_price_usd": "199.66",
+    "quote_token_price_native_currency": "1.0",
+    "base_token_price_quote_token": "0.008682983695",
+    "quote_token_price_base_token": "115.167785072",
+    "address": "BEFrNg2GRwq37joZhkiKPLJD9oYH26SEQWtPCNajnMi7",
+    "name": "LIBRA / SOL",
+    "pool_created_at": "2025-02-14T23:24:01Z",
+    "token_price_usd": "1.8247868204",
+    "fdv_usd": "1824785643.68058",
+    "market_cap_usd": "547404611.880183",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "17550.3209"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_AwQGRLwVY3scojWr2XQDfPX9HKwJpsLzZBfAdi3FQeKf",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "20.4182102638",
+    "base_token_price_native_currency": "0.102717628855201",
+    "quote_token_price_usd": "3.6028092293",
+    "quote_token_price_native_currency": "0.0181246062446609",
+    "base_token_price_quote_token": "5.667302642",
+    "quote_token_price_base_token": "0.176450785",
+    "address": "AwQGRLwVY3scojWr2XQDfPX9HKwJpsLzZBfAdi3FQeKf",
+    "name": "TRUMP / LIBRA",
+    "pool_created_at": "2025-02-14T22:28:16Z",
+    "token_price_usd": "3.6028092293",
+    "fdv_usd": "3602747169.99877",
+    "market_cap_usd": "1080780705.88596",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "13154.6578"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "raydium-clmm",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_EV7EbPjtWGvNYsc7phCnvspWvK79MrxSApQMMduZTEVR",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "1.2849910415",
+    "base_token_price_native_currency": "0.00646195633284075",
+    "quote_token_price_usd": "199.33",
+    "quote_token_price_native_currency": "1.0",
+    "base_token_price_quote_token": "0.006461956333",
+    "quote_token_price_base_token": "154.75189687",
+    "address": "EV7EbPjtWGvNYsc7phCnvspWvK79MrxSApQMMduZTEVR",
+    "name": "LIBRA / SOL",
+    "pool_created_at": "2025-02-14T22:39:42Z",
+    "token_price_usd": "1.2849910415",
+    "fdv_usd": "1284990212.86956",
+    "market_cap_usd": "385475176.86895",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "9747.4074"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_CaNCcBnJ3ecwQEiU7Wexi7AuoV1NWehyxT781ch84nqT",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.07394212512",
+    "base_token_price_native_currency": "0.000658739911370561",
+    "quote_token_price_usd": "0.9967123545",
+    "quote_token_price_native_currency": "0.00780938928571429",
+    "base_token_price_quote_token": "0.08435229533",
+    "quote_token_price_base_token": "11.8550419535",
+    "address": "CaNCcBnJ3ecwQEiU7Wexi7AuoV1NWehyxT781ch84nqT",
+    "name": "LIBRA / USDC",
+    "pool_created_at": "2025-02-14T22:43:02Z",
+    "token_price_usd": "0.07394212512",
+    "fdv_usd": "73941985.036925",
+    "market_cap_usd": "22181363.79023",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "3657.5594"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  },
+  {
+   "id": "solana_C9iRC9yEF9btUskde41pwKzTuQce3hRoRuWbUGJkVWav",
+   "type": "pool",
+   "attributes": {
+    "base_token_price_usd": "0.2931331603",
+    "base_token_price_native_currency": "0.0000623611223823381",
+    "quote_token_price_usd": "166.87",
+    "quote_token_price_native_currency": "1.0",
+    "base_token_price_quote_token": "0.00006236112238",
+    "quote_token_price_base_token": "16035.6318455747",
+    "address": "C9iRC9yEF9btUskde41pwKzTuQce3hRoRuWbUGJkVWav",
+    "name": "LIBRA / SOL",
+    "pool_created_at": "2025-02-14T22:19:33Z",
+    "token_price_usd": "0.2931331603",
+    "fdv_usd": "293132888.496426",
+    "market_cap_usd": "87934898.5039573",
+    "price_change_percentage": {
+     "m5": "0",
+     "m15": "0",
+     "m30": "0",
+     "h1": "0",
+     "h6": "0",
+     "h24": "0"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m15": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "m30": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h1": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h6": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     },
+     "h24": {
+      "buys": 0,
+      "sells": 0,
+      "buyers": 0,
+      "sellers": 0,
+      "unique_traders": null
+     }
+    },
+    "volume_usd": {
+     "m5": "0.0",
+     "m15": "0.0",
+     "m30": "0.0",
+     "h1": "0.0",
+     "h6": "0.0",
+     "h24": "0.0"
+    },
+    "reserve_in_usd": "4865.8192"
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora",
+      "type": "dex"
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "data": {
+  "id": "solana_DywR4cjNLhPy1dV9tBShpCbXoAAq3LN3Wajj9Gw64co9",
+  "type": "pool",
+  "attributes": {
+   "base_token_price_usd": "0.00148936378992751927333654050543994142915840007627344432049416995",
+   "base_token_price_native_currency": "0.0000213087490932794",
+   "quote_token_price_usd": "65.078156018688630357458269153044501011368137245",
+   "quote_token_price_native_currency": "1.0",
+   "base_token_price_quote_token": "0.00002130874909",
+   "quote_token_price_base_token": "46929.080427128",
+   "address": "DywR4cjNLhPy1dV9tBShpCbXoAAq3LN3Wajj9Gw64co9",
+   "name": "LIBRA / SOL",
+   "pool_name": "LIBRA / SOL",
+   "pool_fee_percentage": null,
+   "pool_created_at": "2025-02-14T22:02:29Z",
+   "fdv_usd": "1489338.1353316",
+   "market_cap_usd": "446783.480842236",
+   "price_change_percentage": {
+    "m5": "0",
+    "m15": "0",
+    "m30": "0",
+    "h1": "0",
+    "h6": "-3.694",
+    "h24": "-19.353"
+   },
+   "transactions": {
+    "m5": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0,
+     "unique_traders": 0
+    },
+    "m15": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0,
+     "unique_traders": 0
+    },
+    "m30": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0,
+     "unique_traders": 0
+    },
+    "h1": {
+     "buys": 0,
+     "sells": 0,
+     "buyers": 0,
+     "sellers": 0,
+     "unique_traders": 0
+    },
+    "h6": {
+     "buys": 2,
+     "sells": 1,
+     "buyers": 2,
+     "sellers": 1,
+     "unique_traders": 3
+    },
+    "h24": {
+     "buys": 13,
+     "sells": 6,
+     "buyers": 8,
+     "sellers": 3,
+     "unique_traders": 10
+    }
+   },
+   "volume_usd": {
+    "m5": "0.0",
+    "m15": "0.0",
+    "m30": "0.0",
+    "h1": "0.0",
+    "h6": "27.4946908786",
+    "h24": "151.127884651"
+   },
+   "reserve_in_usd": "2737.4994",
+   "locked_liquidity_percentage": "0.889977511655208"
+  },
+  "relationships": {
+   "base_token": {
+    "data": {
+     "id": "solana_Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+     "type": "token"
+    }
+   },
+   "quote_token": {
+    "data": {
+     "id": "solana_So11111111111111111111111111111111111111112",
+     "type": "token"
+    }
+   },
+   "dex": {
+    "data": {
+     "id": "raydium",
+     "type": "dex"
+    }
+   }
+  }
+ }
+}
